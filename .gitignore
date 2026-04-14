@@ -1,0 +1,8 @@
+target/
+bin/
+*.exe
+*.pdb
+.env
+*.html
+*.js
+slcm-feedback-automation
